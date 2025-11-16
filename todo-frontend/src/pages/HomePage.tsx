@@ -12,10 +12,8 @@ const HomePage = () => {
 
 	const queryClient = useQueryClient();
 
-	const { user, clearUser } = useAuthStore((state) => ({
-		user: state.user,
-		clearUser: state.clearUser,
-	}));
+	const user = useAuthStore((state) => state.user);
+	const clearUser = useAuthStore((state) => state.clearUser);
 
 	const {
 		data: todos,
