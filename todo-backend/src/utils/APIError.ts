@@ -1,4 +1,4 @@
-import { DEFAULT_ERROR_MESSAGE } from "../constants";
+import { DEFAULT_ERROR_MESSAGE } from "../constants.ts";
 
 class ApiError extends Error {
 	statusCode: number;

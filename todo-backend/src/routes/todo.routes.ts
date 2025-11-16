@@ -1,6 +1,6 @@
 import express from "express";
-import { auth } from "../middlewares/auth.middleware";
-import { getTodos, createTodo, updateTodo, toggleTodoStatus, deleteTodo } from "../controllers/todo.controller";
+import { auth } from "../middlewares/auth.middleware.ts";
+import { getTodos, createTodo, updateTodo, toggleTodoStatus, deleteTodo } from "../controllers/todo.controller.ts";
 
 const router = express.Router();
 

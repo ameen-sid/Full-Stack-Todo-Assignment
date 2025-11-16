@@ -1,5 +1,5 @@
-import mailSender from "../mailSender";
-import ApiError from "../APIError";
+import mailSender from "../mailSender.ts";
+import ApiError from "../APIError.ts";
 
 const resetPasswordEmailTemplate = (RESET_URL: string): string => {
 	return `<!DOCTYPE html>

@@ -1,8 +1,8 @@
 import { Request, Response, NextFunction } from "express";
 import mongoose from "mongoose";
-import ErrorLog from "../models/error-log.model";
-import ApiError from "../utils/APIError";
-import ApiResponse from "../utils/APIResponse";
+import ErrorLog from "../models/error-log.model.ts";
+import ApiError from "../utils/APIError.ts";
+import ApiResponse from "../utils/APIResponse.ts";
 
 export const globalErrorHandler = async (err: Error, req: Request, res: Response, next: NextFunction) => {
 

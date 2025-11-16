@@ -1,8 +1,8 @@
 "use server";
 
 import nodemailer, { SendMailOptions, SentMessageInfo, TransportOptions } from "nodemailer";
-import { EMAIL_USERNAME } from "../constants";
-import ApiError from "./APIError";
+import { EMAIL_USERNAME } from "../constants.ts";
+import ApiError from "./APIError.ts";
 
 interface MailSenderProps {
 	email: string;

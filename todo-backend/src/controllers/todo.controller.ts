@@ -1,10 +1,10 @@
 import { Response } from "express";
 import mongoose from "mongoose";
-import Todo from "../models/todo.model";
-import asyncHandler from "../utils/asyncHandler";
-import ApiError from "../utils/APIError";
-import ApiResponse from "../utils/APIResponse";
-import { AuthRequest } from "../middlewares/auth.middleware";
+import Todo from "../models/todo.model.ts";
+import asyncHandler from "../utils/asyncHandler.ts";
+import ApiError from "../utils/APIError.ts";
+import ApiResponse from "../utils/APIResponse.ts";
+import { AuthRequest } from "../middlewares/auth.middleware.ts";
 
 /*
  * @desc	Get all todos for the logged-in user

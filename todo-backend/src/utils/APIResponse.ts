@@ -1,4 +1,4 @@
-import { DEFAULT_SUCCESS_MESSAGE } from "../constants";
+import { DEFAULT_SUCCESS_MESSAGE } from "../constants.ts";
 
 class ApiResponse<T> {
 	statusCode: number;

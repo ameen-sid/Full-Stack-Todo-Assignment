@@ -1,12 +1,12 @@
 import { Response } from "express";
 import crypto from "crypto";
-import User from "../models/user.model";
-import { COOKIE_OPTIONS } from "../constants";
-import asyncHandler from "../utils/asyncHandler";
-import ApiError from "../utils/APIError";
-import ApiResponse from "../utils/APIResponse";
-import { AuthRequest } from "../middlewares/auth.middleware";
-import sendResetPasswordEmail from "../utils/mails/sendResetPasswordEmail";
+import User from "../models/user.model.ts";
+import { COOKIE_OPTIONS } from "../constants.ts";
+import asyncHandler from "../utils/asyncHandler.ts";
+import ApiError from "../utils/APIError.ts";
+import ApiResponse from "../utils/APIResponse.ts";
+import { AuthRequest } from "../middlewares/auth.middleware.ts";
+import sendResetPasswordEmail from "../utils/mails/sendResetPasswordEmail.ts";
 
 /*
  * @desc 	Register a new user

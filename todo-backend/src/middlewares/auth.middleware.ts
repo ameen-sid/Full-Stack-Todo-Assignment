@@ -1,8 +1,8 @@
 import { Request, Response, NextFunction } from "express";
 import jwt from "jsonwebtoken";
-import User, { IUser } from "../models/user.model";
-import asyncHandler from "../utils/asyncHandler";
-import ApiError from "../utils/APIError";
+import User, { IUser } from "../models/user.model.ts";
+import asyncHandler from "../utils/asyncHandler.ts";
+import ApiError from "../utils/APIError.ts";
 
 export interface AuthRequest extends Request {
 	user?: IUser;

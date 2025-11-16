@@ -1,5 +1,5 @@
 import { Schema, Document, model, Types } from "mongoose";
-import { IUser } from "./user.model";
+import { IUser } from "./user.model.ts";
 
 export interface ITodo extends Document {
 	user: Types.ObjectId | IUser;

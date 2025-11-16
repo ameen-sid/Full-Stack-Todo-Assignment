@@ -1,6 +1,6 @@
 import express from "express";
-import { auth } from "../middlewares/auth.middleware";
-import { signUp, login, logOut, resetPasswordToken, resetPassword } from "../controllers/auth.controller";
+import { auth } from "../middlewares/auth.middleware.ts";
+import { signUp, login, logOut, resetPasswordToken, resetPassword } from "../controllers/auth.controller.ts";
 
 const router = express.Router();
 
