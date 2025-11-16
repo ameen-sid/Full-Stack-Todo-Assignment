@@ -10,7 +10,7 @@ router.route('/')
 	.get(getTodos)
 	.post(createTodo);
 
-router.post('/:id/mark', toggleTodoStatus);
+router.patch('/:id/toggle-status', toggleTodoStatus);
 
 router.route('/:id')
 	.put(updateTodo)
