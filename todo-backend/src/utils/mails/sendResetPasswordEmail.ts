@@ -1,3 +1,4 @@
+import { HTTP_STATUS } from "../../constants.ts";
 import mailSender from "../mailSender.ts";
 import ApiError from "../APIError.ts";
 
@@ -90,7 +91,7 @@ const sendResetPasswordEmail = async (email: string, reset_url: string): Promise
 	} catch(error) {
 
 		console.error('Error while sending reset password email: ', error);
-		throw new ApiError(500, 'Failed to send reset password email. Please try again.');
+		throw new ApiError(HTTP_STATUS.INTERNAL_SERVER_ERROR, 'Failed to send reset password email. Please try again.');
 	}
 };
 

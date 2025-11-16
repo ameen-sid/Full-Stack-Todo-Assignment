@@ -1,7 +1,7 @@
 "use server";
 
 import nodemailer, { SendMailOptions, SentMessageInfo, TransportOptions } from "nodemailer";
-import { EMAIL_USERNAME } from "../constants.ts";
+import { EMAIL_USERNAME, HTTP_STATUS } from "../constants.ts";
 import ApiError from "./APIError.ts";
 
 interface MailSenderProps {
@@ -42,7 +42,7 @@ const mailSender = async ({
 	} catch (error) {
 
 		console.error('Error while sending mail: ', error);
-		throw new ApiError(500, 'Failed to send the email.');
+		throw new ApiError(HTTP_STATUS.INTERNAL_SERVER_ERROR, 'Failed to send the email.');
 	}
 };
 
