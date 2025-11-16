@@ -74,10 +74,18 @@ export const login = asyncHandler(async (req: AuthRequest, res: Response) => {
 
 	const accessToken = user.generateAccessToken();
 
+	const userData = {
+		user: {
+			_id: user._id,
+			email: email,
+		},
+		token: accessToken,
+	};
+
 	return res
 			.status(200)
 			.cookie('accessToken', accessToken, COOKIE_OPTIONS)
-			.json(new ApiResponse(200, null, 'User logged in successfully'));
+			.json(new ApiResponse(200, userData, 'User logged in successfully'));
 });
 
 /*
